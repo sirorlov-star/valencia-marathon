@@ -82,7 +82,7 @@ def steps_for(wo):
             out.append(f"- 20s {STRIDE} Stride {i}/4"); out.append(f"- 60s {REC} Walk {i}/4")
         out.append(f"- 5m {REC} Walk"); return out
     if "valencia marathon" in n:
-        return [f"- 10km 75-82% HR Hold back - easy start", f"- 22km {MP} Settle into goal pace", f"- 10.2km 80-90% HR Press only if still strong"]
+        return [f"- 10km 75-82% HR Hold back - easy start", f"- 20km {MP} Settle into goal pace to km 30", f"- 12.2km 80-90% HR Hold the effort - drift is normal"]
     if dur: return [f"- {dur}m {EASY} Easy"]
     if dist: return [f"- {dist}km {EASY} Easy"]
     return None
